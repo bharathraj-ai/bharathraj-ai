@@ -1,277 +1,378 @@
-# 👋 Hey there! I'm Bharathraj S
+<!--
+  BHARATHRAJ S | GITHUB PROFILE
+  Design: Light Bento Grid Dashboard
+-->
 
-<h3 align="center">🚀 AI & Data Science Student | Backend Developer | Full Stack Developer</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=700&lines=Building+Scalable+Backend+Applications;Learning+Spring+Boot+%26+System+Design;Solving+Data+Structures+%26+Algorithms;Turning+Ideas+Into+Real+Projects" alt="Typing SVG" />
-</p>
+# BHARATHRAJ S
 
-<p align="center">
+### Building ideas into scalable software.
+
+**AI & Data Science Undergraduate · Backend Developer · Full Stack Developer**
+
+<p>
   <a href="https://github.com/bharathraj-ai">
-    <img src="https://komarev.com/ghpvc/?username=bharathraj-ai&label=Profile%20Views&color=blue&style=flat" alt="Profile views"/>
+    <img src="https://img.shields.io/badge/GitHub-bharathraj--ai-181717?style=flat-square&logo=github" />
   </a>
-  <img src="https://img.shields.io/github/followers/bharathraj-ai?label=Followers&style=flat&color=blue" alt="GitHub followers"/>
+  <a href="https://leetcode.com/u/bharath20102006/">
+    <img src="https://img.shields.io/badge/LeetCode-Problem%20Solver-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
+  </a>
+  <a href="https://profolio-tau-orpin.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white" />
+  </a>
 </p>
 
----
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=2563EB&center=true&vCenter=true&width=650&lines=Backend+Development;Spring+Boot+%7C+REST+APIs+%7C+PostgreSQL;Building+Real-World+Projects;Learning+Docker+%26+Cloud+Technologies" />
 
-## 🧑‍💻 About Me
-
-I'm a passionate **Artificial Intelligence and Data Science undergraduate** at KIT – Kalaignar Karunanidhi Institute of Technology, Coimbatore.
-
-I enjoy building practical software solutions, exploring backend engineering, solving algorithmic problems and learning how real-world applications work behind the scenes.
-
-- 🎓 B.Tech – Artificial Intelligence & Data Science (2024–2028)
-- 💻 Interested in Backend Development, Full Stack Development and AI
-- ⚙️ Currently focusing on Java, Spring Boot and REST API development
-- 🗄️ Working with PostgreSQL, Redis and database design
-- 🧠 Practising Data Structures and Algorithms
-- 🐳 Exploring Docker and cloud deployment
-- 🏗️ Building real-world projects to improve engineering skills
-- 🎯 Goal: Become a strong software engineer and build scalable applications
-
-> "Great software is built one problem, one solution and one improvement at a time."
+</div>
 
 ---
 
-## 🖥️ My Developer Journey
+## 01 / About Me
 
-```bash
-bharath@developer:~$ whoami
+<table>
+<tr>
+<td width="65%" valign="top">
 
-Name          : Bharathraj S
-Degree        : B.Tech AI & Data Science
-Institution   : KIT, Coimbatore
-Graduation    : 2028
-Primary Focus : Backend Engineering
+### Hello, I'm Bharathraj 👋
 
-bharath@developer:~$ skills
+I'm an undergraduate student pursuing **B.Tech in Artificial Intelligence and Data Science** at KIT, Coimbatore.
 
-Languages     : Java, Python, C++, SQL
-Backend       : Spring Boot, REST APIs, JWT
-Frontend      : React, JavaScript, HTML, CSS
-Database      : PostgreSQL, MySQL, Redis
-Tools         : Git, GitHub, Docker
+I enjoy engineering practical software products, designing backend systems, solving algorithmic problems and exploring modern technologies.
 
-bharath@developer:~$ currently_learning
+My current focus is backend development with Java and Spring Boot, building secure REST APIs and understanding how scalable applications work.
 
-[+] Advanced Spring Boot
-[+] Backend Architecture
-[+] Docker & Containerization
-[+] AWS Cloud Fundamentals
-[+] Data Structures & Algorithms
+- 🎓 AI & Data Science — 2024–2028
+- 💻 Backend and Full Stack Development
+- 🔐 Authentication, APIs and database design
+- 🧠 Data Structures & Algorithms
+- 🐳 Learning Docker and AWS
+- 🚀 Building practical, real-world applications
 
-bharath@developer:~$ status
+</td>
+<td width="35%" valign="top">
 
-Building | Learning | Practising | Improving
-```
+### Developer Snapshot
+
+| | |
+|---|---|
+| **Primary language** | Java |
+| **Backend** | Spring Boot |
+| **Frontend** | React |
+| **Database** | PostgreSQL |
+| **Caching** | Redis |
+| **Current focus** | Backend Engineering |
+| **Next goal** | Docker & AWS |
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠️ Technical Skills
+## 02 / Tech Stack
 
-### Programming Languages
+### Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,sql" />
+<img src="https://skillicons.dev/icons?i=java,python,cpp,js" />
 </p>
 
-### Backend Development
+### Backend Engineering
 
 <p>
-  <img src="https://skillicons.dev/icons?i=spring,hibernate,maven" />
+<img src="https://skillicons.dev/icons?i=spring,hibernate,maven" />
 </p>
 
-- Java and Spring Boot
-- RESTful API development
-- Spring Security and JWT authentication
-- DTO, Service and Repository architecture
-- CRUD operations
-- Exception handling
-- Password hashing with BCrypt
+`Spring Boot` · `REST APIs` · `Spring Security` · `JWT` · `BCrypt` · `DTO` · `JPA`
 
 ### Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react,html,css,js,vite" />
+<img src="https://skillicons.dev/icons?i=react,html,css,js,vite" />
 </p>
 
-- React fundamentals
-- Component-based architecture
-- API integration
-- Responsive UI development
+`React` · `JavaScript` · `HTML5` · `CSS3` · `Vite`
 
-### Database & Caching
+### Databases & Infrastructure
 
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,docker,aws" />
 </p>
 
-- PostgreSQL
-- MySQL
-- Redis
-- SQL queries and database relationships
+`PostgreSQL` · `MySQL` · `Redis` · `MongoDB` · `Docker` · `AWS`
 
-### Tools & Platforms
+### Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,aws,vscode,idea" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,idea" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## 03 / Featured Projects
 
-### 🔐 1. Data Guardian 2.0
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**Secure File Sharing & Access Management Platform**
+### 🔐 Data Guardian 2.0
 
-A secure platform designed to share files with controlled access, encryption and verification.
+**Secure File Sharing Platform**
 
-**Key Features**
-- AES-GCM based file encryption
-- OTP-based email verification
-- Google OAuth authentication
+A security-focused application for sharing files with controlled access, encryption and verification.
+
+**Highlights**
+- AES-GCM encryption
+- OTP email verification
+- Google OAuth
 - Secure sharing links
-- Access control and kill switch
-- Live editing and access management
+- Access management
+- Kill switch and live editing
 
-**Tech Stack:** Next.js, TypeScript, Prisma, PostgreSQL, Redis, MongoDB, Gmail SMTP
+**Stack**
 
-🔗 [View Project](https://dataguardian.online)
+`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Redis` `MongoDB`
 
-### 🛒 2. Sarvi Collection
+<a href="https://dataguardian.online">↗ Explore Project</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 Sarvi Collection
 
 **Full Stack E-commerce Platform**
 
-A full-stack shopping application focused on product management, database integration and admin functionality.
+An e-commerce application focused on product management, admin operations and database-driven shopping workflows.
 
-**Key Features**
+**Highlights**
 - Product and category management
 - Admin and guest access
-- Backend REST API integration
-- PostgreSQL database
-- Redis caching
+- REST API integration
 - Image storage and retrieval
+- Redis caching
+- PostgreSQL persistence
 
-**Tech Stack:** React, Spring Boot, PostgreSQL, Redis, Docker
+**Stack**
 
-🔗 [View Repository](https://github.com/sarvicollection/sarvi-collection)
+`React` `Spring Boot` `PostgreSQL` `Redis` `Docker`
 
-### 🌐 3. Personal Developer Portfolio
+<a href="https://github.com/sarvicollection/sarvi-collection">↗ View Repository</a>
 
-A personal portfolio to showcase my projects, technical skills, achievements and developer journey.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Key Features**
-- Project showcase
-- Skills and technology sections
-- Backend API integration
-- Database-driven content
+### 🌐 Personal Developer Portfolio
+
+**Personal Portfolio Platform**
+
+A platform showcasing my technical journey, projects, achievements and skills.
+
+**Highlights**
+- Dynamic project and skill sections
+- React frontend
+- Spring Boot backend
+- PostgreSQL integration
 - Trusted admin device management
 
-**Tech Stack:** React, Spring Boot, PostgreSQL
+**Stack**
 
-🔗 [Visit Portfolio](https://profolio-tau-orpin.vercel.app/)
+`React` `Spring Boot` `PostgreSQL`
 
----
+<a href="https://profolio-tau-orpin.vercel.app/">↗ Visit Portfolio</a>
 
-## 🧠 Data Structures & Algorithms
+</td>
+<td width="50%" valign="top">
 
-I regularly practise problem-solving to strengthen my logical thinking, coding efficiency and implementation skills.
+### 🧠 Other Areas of Exploration
 
-**Topics I Practise**
-- Arrays and Strings
-- Hashing
-- Binary Search
-- Linked Lists
-- Stacks and Queues
-- Trees and Binary Search Trees
-- Graphs and BFS / DFS
-- Topological Sorting
-- Shortest Path Algorithms
-- Dynamic Programming
+**Learning and Building**
 
-<p>
-  <a href="https://leetcode.com/u/bharath20102006/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-</p>
+- Text-to-SQL — Intella
+- Personal AI applications
+- Smart Contest/Event Reminder
+- School ERP Portal — PaperBuddy Industry Hackathon
+
+**Interests**
+
+`AI Applications` `Backend Systems` `Automation` `Problem Solving`
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🏆 Achievements & Recognition
+## 04 / Problem Solving
 
-| Achievement | Position |
+<div align="center">
+
+### Think. Solve. Optimize. Repeat.
+
+<a href="https://leetcode.com/u/bharath20102006/">
+<img src="https://img.shields.io/badge/LeetCode-bharath20102006-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+
+</div>
+
+**Topics I practise**
+
+| Fundamentals | Advanced |
 |---|---|
-| Intra-College Project Hackathon | 🥇 1st Place |
-| Codewar 2.0 – Park College | 🥇 1st Place |
-| Intra-College Coding Hackathon | 🥈 2nd Place |
-| CLONE-X | 🏅 Runner-up |
-| PaperBuddy Industry Hackathon | 5th Place |
+| Arrays & Strings | Graph Algorithms |
+| Hashing | BFS & DFS |
+| Binary Search | Topological Sorting |
+| Linked Lists | Shortest Paths |
+| Stacks & Queues | Dynamic Programming |
+| Trees & BST | Greedy Algorithms |
 
-### Certifications & Recognition
-
-- AWS Cloud Internship – Finestcoder
-- NPTEL – Database Management Systems
-- Data Guardian – Incubation Seed Grant
-- Hackathon and project development experience
+I focus on understanding the intuition, writing clean implementations and improving problem-solving consistency.
 
 ---
 
-## 📊 GitHub Statistics
+## 05 / Achievements & Recognition
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=bharathraj-ai&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharathraj-ai&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=bharathraj-ai&theme=tokyonight&hide_border=true" />
-</p>
+### 🏆 Competition Achievements
 
-### 📈 Contribution Activity
+**🥇 1st Place**  
+Intra-College Project Hackathon
 
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=bharathraj-ai&theme=tokyo-night&hide_border=true" />
-</p>
+**🥇 1st Place**  
+Codewar 2.0 — Park College  
+Team achievement: solved 5 out of 6 problems
 
----
+**🥈 2nd Place**  
+Intra-College Coding Hackathon
 
-## 🎯 2026–2027 Learning Roadmap
+**🏅 Runner-up**  
+CLONE-X
 
-- [x] Learn Java fundamentals
-- [x] Build REST APIs with Spring Boot
-- [x] Implement JWT authentication
-- [x] Work with PostgreSQL
-- [ ] Strengthen Spring Boot through practical projects
-- [ ] Master Docker and containerization
-- [ ] Learn AWS deployment
-- [ ] Improve system design fundamentals
-- [ ] Build production-ready backend applications
-- [ ] Strengthen DSA and problem-solving
+**🏅 5th Place**  
+PaperBuddy Industry Hackathon — School ERP Portal
 
----
+</td>
+<td width="50%" valign="top">
 
-## 🤝 Connect With Me
+### 📜 Certifications & Recognition
 
-<p align="center">
-  <a href="https://github.com/bharathraj-ai">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/bharath20102006/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-  </a>
-  <a href="https://profolio-tau-orpin.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-</p>
+- AWS Cloud Internship — Finestcoder
+- NPTEL — Database Management Systems
+- Data Guardian — Incubation Seed Grant of ₹10,000
+
+### 🎓 Academic Background
+
+**KIT – Kalaignar Karunanidhi Institute of Technology**
+
+B.Tech — Artificial Intelligence & Data Science
+
+2024–2028 · Coimbatore, India
+
+</td>
+</tr>
+</table>
 
 ---
 
-<p align="center">
-  <b>💡 Learn continuously. Build consistently. Improve every day.</b>
-</p>
+## 06 / GitHub Analytics
 
-<p align="center">
-  ⭐ Thanks for visiting my profile! Let's build something meaningful.
-</p>
+<div align="center">
+
+<a href="https://github.com/bharathraj-ai">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=bharathraj-ai&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=2563EB&icon_color=2563EB&text_color=334155&rank_icon=github" />
+</a>
+
+<a href="https://github.com/bharathraj-ai">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharathraj-ai&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=2563EB&text_color=334155" />
+</a>
+
+<br/>
+
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=bharathraj-ai&hide_border=true&background=FFFFFF&ring=2563EB&fire=F59E0B&currStreakLabel=2563EB&sideLabels=334155&dates=64748B" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=bharathraj-ai&bg_color=ffffff&color=334155&line=2563eb&point=2563eb&area=true&hide_border=true" />
+
+</div>
+
+---
+
+## 07 / Current Learning Roadmap
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Completed / Covered
+
+- [x] Java fundamentals
+- [x] Spring Boot fundamentals
+- [x] REST API development
+- [x] CRUD operations
+- [x] PostgreSQL integration
+- [x] JWT authentication implementation
+
+</td>
+<td width="50%" valign="top">
+
+### Next Milestones
+
+- [ ] Strengthen Spring Boot through practice
+- [ ] Docker and containerization
+- [ ] AWS fundamentals and deployment
+- [ ] System design fundamentals
+- [ ] Advanced backend architecture
+- [ ] Build production-ready applications
+
+</td>
+</tr>
+</table>
+
+---
+
+## 08 / Beyond Coding
+
+I believe software engineering is not just about writing code. It's about understanding problems, designing solutions and continuously improving.
+
+**What drives me:**
+
+- 🧩 Solving challenging problems
+- 🏗️ Building useful software products
+- 🔍 Understanding how systems work internally
+- 🤝 Learning through teamwork and hackathons
+- 📈 Growing into a strong software engineer
+
+---
+
+## 09 / Let's Connect
+
+<div align="center">
+
+### Have an interesting idea or opportunity?
+
+I'm always interested in connecting with developers, collaborating on projects and learning from the tech community.
+
+<a href="https://github.com/bharathraj-ai">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://leetcode.com/u/bharath20102006/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+</a>
+<a href="https://profolio-tau-orpin.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<br/><br/>
+
+**BUILD · LEARN · SOLVE · REPEAT**
+
+*Thanks for visiting my GitHub profile!*
+
+</div>
