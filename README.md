@@ -43,12 +43,12 @@ I enjoy engineering practical software products, designing backend systems, solv
 
 My current focus is backend development with Java and Spring Boot, building secure REST APIs and understanding how scalable applications work.
 
-- 🎓 AI & Data Science — 2024–2028
-- 💻 Backend and Full Stack Development
-- 🔐 Authentication, APIs and database design
-- 🧠 Data Structures & Algorithms
-- 🐳 Learning Docker and AWS
-- 🚀 Building practical, real-world applications
+-  AI & Data Science — 2024–2028
+-  Backend and Full Stack Development
+-  Authentication, APIs and database design
+-  Data Structures & Algorithms
+-  Learning Docker and AWS
+-  Building practical, real-world applications
 
 </td>
 <td width="35%" valign="top">
@@ -117,7 +117,7 @@ My current focus is backend development with Java and Spring Boot, building secu
 <tr>
 <td width="50%" valign="top">
 
-### 🔐 Data Guardian 2.0
+###  Data Guardian 2.0
 
 **Secure File Sharing Platform**
 
@@ -165,7 +165,7 @@ An e-commerce application focused on product management, admin operations and da
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Personal Developer Portfolio
+###  Personal Developer Portfolio
 
 **Personal Portfolio Platform**
 
@@ -187,7 +187,7 @@ A platform showcasing my technical journey, projects, achievements and skills.
 </td>
 <td width="50%" valign="top">
 
-### 🧠 Other Areas of Exploration
+###  Other Areas of Exploration
 
 **Learning and Building**
 
@@ -233,40 +233,14 @@ I focus on understanding the intuition, writing clean implementations and improv
 
 ---
 
-## 05 / Achievements & Recognition
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏆 Competition Achievements
-
-**🥇 1st Place**  
-Intra-College Project Hackathon
-
-**🥇 1st Place**  
-Codewar 2.0 — Park College  
-Team achievement: solved 5 out of 6 problems
-
-**🥈 2nd Place**  
-Intra-College Coding Hackathon
-
-**🏅 Runner-up**  
-CLONE-X
-
-**🏅 5th Place**  
-PaperBuddy Industry Hackathon — School ERP Portal
-
-</td>
-<td width="50%" valign="top">
-
-### 📜 Certifications & Recognition
+###  Certifications & Recognition
 
 - AWS Cloud Internship — Finestcoder
 - NPTEL — Database Management Systems
 - Data Guardian — Incubation Seed Grant of ₹10,000
 
-### 🎓 Academic Background
+###  Academic Background
 
 **KIT – Kalaignar Karunanidhi Institute of Technology**
 
@@ -343,11 +317,11 @@ I believe software engineering is not just about writing code. It's about unders
 
 **What drives me:**
 
-- 🧩 Solving challenging problems
-- 🏗️ Building useful software products
-- 🔍 Understanding how systems work internally
-- 🤝 Learning through teamwork and hackathons
-- 📈 Growing into a strong software engineer
+-  Solving challenging problems
+-  Building useful software products
+-  Understanding how systems work internally
+-  Learning through teamwork and hackathons
+-  Growing into a strong software engineer
 
 ---
 
