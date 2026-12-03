@@ -57,7 +57,7 @@ My current focus is backend development with Java and Spring Boot, building secu
 
 | | |
 |---|---|
-| **Primary language** | Java |
+| **Primary language** | c++ |
 | **Backend** | Spring Boot |
 | **Frontend** | React |
 | **Database** | PostgreSQL |
