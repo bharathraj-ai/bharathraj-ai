@@ -1,43 +1,33 @@
  <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Bharathraj+S;Backend+Developer;C%2B%2B+Programmer;Building+Scalable+Software" alt="Typing SVG" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:1D4ED8,100:38BDF8&text=BHARATHRAJ%20S&fontColor=FFFFFF&fontSize=55&fontAlignY=45&desc=Backend%20Developer%20%7C%20C%2B%2B%20Programmer&descAlignY=65&descSize=18&animation=fadeIn" />
 
-### Backend Developer | C++ Programmer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Backend+Developer;C%2B%2B+Programmer;Building+Scalable+Applications;Designing+Reliable+Backend+Systems;Always+Learning+and+Building" />
 
-**Building reliable backends. Solving complex problems. Creating scalable software.**
+<p>
+<a href="https://bharathraj.site"><img src="https://img.shields.io/badge/Portfolio-bharathraj.site-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://github.com/bharathraj-ai"><img src="https://img.shields.io/badge/GitHub-bharathraj--ai-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/bharathraj2010/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:bharathraj95317@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
 
-<a href="https://bharathraj.site">
-<img src="https://img.shields.io/badge/PORTFOLIO-bharathraj.site-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://github.com/bharathraj-ai">
-<img src="https://img.shields.io/badge/GITHUB-bharathraj--ai-24292F?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/bharathraj2010/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:bharathraj95317@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=bharathraj-ai&label=PROFILE+VIEWS&color=2563EB&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=bharathraj-ai&label=PROFILE+VIEWS&color=2563EB&style=flat-square" />
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 I'm **Bharathraj S**, an Artificial Intelligence and Data Science undergraduate passionate about **Backend Development, Data Structures & Algorithms, and scalable software engineering**.
 
 My primary programming language is **C++**, which I use to strengthen my problem-solving skills and understanding of algorithms.
 
-I enjoy working on the backend side of applications — designing REST APIs, implementing business logic, managing databases, building authentication systems, and integrating different services.
+I enjoy building the server-side components of applications — designing REST APIs, implementing business logic, managing databases, developing authentication systems, and integrating services.
 
 I'm interested in understanding how backend systems work internally, how data flows between services, and how applications can handle real-world requirements efficiently.
 
-I believe good software is not just about writing code; it is about building systems that are **maintainable, secure, efficient, and reliable**.
+My goal is to become a strong backend engineer capable of designing and developing secure, maintainable, and efficient software systems.
 
 ### What I Focus On
 
@@ -52,78 +42,64 @@ I believe good software is not just about writing code; it is about building sys
 
 - Docker and containerization.
 - AWS cloud infrastructure and deployment.
-- Scalable backend architecture.
-- Distributed systems and system design.
-- Database optimization and performance.
+- System design fundamentals.
+- Distributed systems.
+- Database optimization and scalable backend architecture.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-**Primary Programming Language**
+### Programming Languages
 
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-
-**Programming Languages**
-
+<p>
 <img src="https://skillicons.dev/icons?i=cpp,java,python,js,ts" />
+</p>
 
-**Backend Development**
+**Primary Language:** C++
 
+### Backend Development
+
+<p>
 <img src="https://skillicons.dev/icons?i=spring,nodejs,express,django" />
+</p>
 
 REST APIs · Authentication · Authorization · RBAC · API Integration · Server-side Development
 
-**Frontend Development**
+### Frontend Development
 
+<p>
 <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
+</p>
 
-**Databases & Caching**
+### Databases & Caching
 
+<p>
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis" />
+</p>
 
-**Cloud, DevOps & Tools**
+### Cloud, DevOps & Tools
 
+<p>
 <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux,postman" />
+</p>
 
 ---
 
-## ⚙️ Backend Engineering Interests
+## Backend Engineering Interests
 
-<table>
-<tr>
-<th>Area</th>
-<th>Focus</th>
-</tr>
-<tr>
-<td>API Development</td>
-<td>REST API design, request handling and API integration</td>
-</tr>
-<tr>
-<td>Database Engineering</td>
-<td>SQL, relational database design and query optimization</td>
-</tr>
-<tr>
-<td>Security</td>
-<td>Authentication, authorization, RBAC and secure access</td>
-</tr>
-<tr>
-<td>Performance</td>
-<td>Redis caching and efficient data processing</td>
-</tr>
-<tr>
-<td>Architecture</td>
-<td>Layered architecture, modular code and service integration</td>
-</tr>
-<tr>
-<td>Cloud & Deployment</td>
-<td>AWS infrastructure, Docker and deployment workflows</td>
-</tr>
-</table>
+| Area | Focus |
+|---|---|
+| API Development | REST API design, request handling and API integration |
+| Database Engineering | SQL, relational database design and query optimization |
+| Security | Authentication, authorization, RBAC and secure access |
+| Performance | Redis caching and efficient data processing |
+| Architecture | Layered architecture, modular code and service integration |
+| Cloud & Deployment | AWS infrastructure, Docker and deployment workflows |
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
@@ -136,11 +112,11 @@ REST APIs · Authentication · Authorization · RBAC · API Integration · Serve
 A security-focused platform for sharing sensitive files with encrypted access and verification mechanisms.
 
 **Key Features**
-- AES-GCM encrypted sharing links.
-- OTP verification and email binding.
-- Controlled access management.
-- Live editing and kill switch.
-- Secure authentication workflows.
+- AES-GCM encrypted sharing links
+- OTP verification and email binding
+- Controlled access management
+- Live editing and kill switch
+- Secure authentication workflows
 
 **Technologies**
 
@@ -160,11 +136,11 @@ Next.js · TypeScript · Prisma · PostgreSQL · Redis · MongoDB · AES-GCM
 A comprehensive school management platform designed to streamline academic and administrative operations.
 
 **Key Features**
-- Multi-tenant RBAC and PostgreSQL RLS.
-- Geofencing and face-recognition attendance.
-- CSP-based timetable generation.
-- Payroll and fee payment workflows.
-- Asynchronous background workers.
+- Multi-tenant RBAC and PostgreSQL RLS
+- Geofencing and face-recognition attendance
+- CSP-based timetable generation
+- Payroll and fee payment workflows
+- Asynchronous background workers
 
 **Technologies**
 
@@ -184,11 +160,11 @@ Next.js · TypeScript · PostgreSQL · Prisma · Redis · AWS · Hono
 A machine-learning-based system for analyzing network traffic and detecting potential cyber threats.
 
 **Key Features**
-- DDoS and MITM threat detection.
-- Network packet analysis using Scapy.
-- XGBoost-based threat classification.
-- Isolation Forest and Autoencoders.
-- Risk analysis and response mechanisms.
+- DDoS and MITM threat detection
+- Network packet analysis using Scapy
+- XGBoost-based threat classification
+- Isolation Forest and Autoencoders
+- Risk analysis and response mechanisms
 
 **Technologies**
 
@@ -206,11 +182,11 @@ Python · Scapy · XGBoost · Isolation Forest · Machine Learning
 A platform built to manage hackathon events and participant workflows.
 
 **Key Features**
-- Event creation and team registration.
-- Team invitations and management.
-- QR-based attendance tracking.
-- Project submissions and judging.
-- Certificate generation and verification.
+- Event creation and team registration
+- Team invitations and management
+- QR-based attendance tracking
+- Project submissions and judging
+- Certificate generation and verification
 
 **Technologies**
 
@@ -230,11 +206,11 @@ Next.js · React · Express.js · PostgreSQL · Redis · Cloudinary
 An enterprise FinOps governance platform for financial visibility, policy enforcement, and cost optimization.
 
 **Key Features**
-- Budget tracking and dashboards.
-- Policy engine and approval workflows.
-- Duplicate vendor expense detection.
-- Z-score anomaly detection.
-- AI-assisted spending analysis.
+- Budget tracking and dashboards
+- Policy engine and approval workflows
+- Duplicate vendor expense detection
+- Z-score anomaly detection
+- AI-assisted spending analysis
 
 **Technologies**
 
@@ -251,10 +227,6 @@ Next.js · MongoDB · Python · Gemini AI
 
 A platform developed to support fest-related activities and event management workflows.
 
-**Technologies**
-
-Fest management platform
-
 [Repository](https://github.com/kitudhayam/udhayam)
 
 </td>
@@ -263,16 +235,15 @@ Fest management platform
 
 ---
 
-## 💼 Experience
+## Experience
 
 ### AWS Intern — Finest Coder
 
-**May 2026 – June 2026 | Coimbatore, India**
+**Coimbatore, India**
 
-- Assisted in deploying and managing AWS cloud infrastructure.
-- Worked with EC2, S3, and IAM services.
-- Monitored system performance and analyzed resource utilization.
-- Gained practical experience in cloud computing and DevOps fundamentals.
+- Gained practical exposure to AWS cloud computing.
+- Worked with cloud infrastructure and deployment concepts.
+- Explored cloud resource management and DevOps fundamentals.
 
 ### Freelance Developer — Tracen
 
@@ -287,38 +258,19 @@ Fest management platform
 
 ---
 
-## 🏆 Achievements
+## Achievements
 
-<table>
-<tr>
-<th>Achievement</th>
-<th>Recognition</th>
-</tr>
-<tr>
-<td>IntraCollege Coding Hackathon</td>
-<td>2nd Place</td>
-</tr>
-<tr>
-<td>CLONE-X Hackathon</td>
-<td>Runner-up</td>
-</tr>
-<tr>
-<td>PaperBuddy Industry Hackathon</td>
-<td>5th Place</td>
-</tr>
-<tr>
-<td>24-Hour Coding Hackathon</td>
-<td>8th Place among 400+ participants</td>
-</tr>
-<tr>
-<td>DataGuardian</td>
-<td>₹10,000 Incubation Seed Grant</td>
-</tr>
-</table>
+| Achievement | Recognition |
+|---|---|
+| IntraCollege Coding Hackathon | 2nd Place |
+| CLONE-X Hackathon | Runner-up |
+| PaperBuddy Industry Hackathon | 5th Place |
+| 24-Hour Coding Hackathon | 8th Place among 400+ participants |
+| DataGuardian | ₹10,000 Incubation Seed Grant |
 
 ---
 
-## 📜 Certifications
+## Certifications
 
 | Certification | Organization | Year |
 |---|---|---:|
@@ -329,7 +281,7 @@ Fest management platform
 
 ---
 
-## 📈 Competitive Programming
+## Competitive Programming
 
 <div align="center">
 
@@ -339,26 +291,26 @@ Fest management platform
 
 ### LeetCode
 
-<img src="https://img.shields.io/badge/Max_Rating-1643-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Maximum_Rating-1643-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
 
 **600+ Problems Solved**
 
 Top 16.79% Globally
 
-<a href="https://leetcode.com/u/bharath20102006/">View Profile</a>
+[Visit Profile](https://leetcode.com/u/bharath20102006/)
 
 </td>
 <td align="center" width="50%">
 
 ### CodeChef
 
-<img src="https://img.shields.io/badge/Rating-1483-brown?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Maximum_Rating-1483-795548?style=for-the-badge&logo=codechef&logoColor=white" />
 
 **2-Star Programmer**
 
 500+ Problems Solved
 
-<a href="https://www.codechef.com/">View Profile</a>
+[Visit CodeChef](https://www.codechef.com/)
 
 </td>
 </tr>
@@ -370,23 +322,43 @@ Top 16.79% Globally
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Achievements
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bharathraj-ai&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharathraj-ai&layout=compact&theme=transparent&hide_border=true" />
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=bharathraj-ai&theme=transparent&hide_border=true" />
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=bharathraj-ai&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=6" />
 
 </div>
 
 ---
 
-## 🎓 Education
+## GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bharathraj-ai&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharathraj-ai&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=bharathraj-ai&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bharathraj-ai&theme=tokyo-night&hide_border=true&area=true" />
+
+</div>
+
+---
+
+## Education
 
 **B.Tech — Artificial Intelligence & Data Science**
 
@@ -401,22 +373,14 @@ Data Structures & Algorithms · Database Management Systems · Object-Oriented P
 
 ---
 
-## 🌐 Connect With Me
+## Connect With Me
 
 <div align="center">
 
-<a href="https://bharathraj.site">
-<img src="https://img.shields.io/badge/Portfolio-bharathraj.site-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
-</a>
-<a href="https://github.com/bharathraj-ai">
-<img src="https://img.shields.io/badge/GitHub-bharathraj--ai-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-<a href="https://leetcode.com/u/bharath20102006/">
-<img src="https://img.shields.io/badge/LeetCode-bharath20102006-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/bharathraj2010/">
-<img src="https://img.shields.io/badge/LinkedIn-bharathraj2010-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+<a href="https://bharathraj.site"><img src="https://img.shields.io/badge/Portfolio-Visit_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://github.com/bharathraj-ai"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://leetcode.com/u/bharath20102006/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/bharathraj2010/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
 <br/><br/>
 
@@ -425,5 +389,7 @@ Data Structures & Algorithms · Database Management Systems · Object-Oriented P
 <br/>
 
 *Learn continuously. Build consistently. Solve intelligently.*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=100&section=footer" />
 
 </div>
