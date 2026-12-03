@@ -18,7 +18,7 @@
   <a href="https://leetcode.com/u/bharath20102006/">
     <img src="https://img.shields.io/badge/LeetCode-Problem%20Solver-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
   </a>
-  <a href="https://profolio-tau-orpin.vercel.app/">
+  <a href="https://bharathraj.site/">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=flat-square&logo=googlechrome&logoColor=white" />
   </a>
 </p>
@@ -47,7 +47,6 @@ My current focus is backend development with Java and Spring Boot, building secu
 -  Backend and Full Stack Development
 -  Authentication, APIs and database design
 -  Data Structures & Algorithms
--  Learning Docker and AWS
 -  Building practical, real-world applications
 
 </td>
